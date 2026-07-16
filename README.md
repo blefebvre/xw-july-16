@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--xw-july-16--blefebvre.aem.page/
+- Live: https://main--xw-july-16--blefebvre.aem.live/
 
 ## Documentation
 
